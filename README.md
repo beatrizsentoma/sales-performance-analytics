@@ -131,7 +131,7 @@ Provides an overview of sales, profit, profit margin, orders, average order valu
 
 ### Profitability Drivers
 
-Explores profitability by sub-category, discount patterns, customer segments, market and region performance, and top-performing products.
+Explores profitability by sub-category, discount patterns, market and region performance, and top-performing products.
 
 ![Profitability Drivers](images/profitability_drivers.png)
 
