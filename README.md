@@ -1,137 +1,167 @@
-# Sales Performance Analytics
+# Global Superstore — Sales Performance Analytics
 
 ## Project Overview
 
-This project analyzes sales performance, profitability, customer segments, products, markets, and discount patterns using the Global Superstore dataset. The goal is to identify business trends, evaluate profitability, and provide actionable insights to support data-driven decision-making.
+An end-to-end data analytics project using the Global Superstore dataset to evaluate sales performance, profitability, customer segments, products, markets, and discount strategies.
+
+The project combines Python, SQL, Excel, and Power BI to transform raw transactional data into actionable business insights and support data-driven decision-making.
 
 ## Business Problem
 
-Sales performance alone does not necessarily reflect business profitability. This project investigates sales trends, profitability across different markets and product categories, customer segments, and the relationship between discounts and profit margins.
+High sales revenue does not necessarily translate into high profitability.
 
-## Objectives
+This project investigates sales trends, market performance, product profitability, customer segments, and discount patterns to identify business opportunities and areas requiring improvement.
 
-- Analyze sales and profitability trends.
-- Identify the best and worst performing markets and regions.
+## Project Objectives
+
+- Analyze sales and profitability trends over time.
+- Identify high- and low-performing markets and regions.
 - Evaluate product and sub-category profitability.
-- Analyze discount patterns and their relationship with profit.
-- Identify business opportunities and areas for improvement.
-- Develop interactive dashboards to support decision-making.
+- Investigate the relationship between discounts and profit margins.
+- Analyze customer segment performance.
+- Develop interactive dashboards to support business decisions.
 
 ## Tools & Technologies
 
-- **Python:** Data cleaning, data validation, exploratory data analysis and automation.
-- **SQL (SQLite):** Data exploration, business queries, aggregations and advanced analysis.
-- **Excel:** Pivot tables, charts, KPI analysis and data exploration.
-- **Power BI:** Interactive dashboards, KPIs, data modeling and visualization.
-- **Git & GitHub:** Version control and project documentation.
+| Technology | Application |
+|---|---|
+| Python | Data cleaning, validation, exploratory analysis, and processing |
+| Pandas | Data manipulation and transformation |
+| NumPy | Numerical operations |
+| Matplotlib | Data visualization |
+| SQL (SQLite) | Data exploration and business analysis |
+| Excel | PivotTables, PivotCharts, and KPI analysis |
+| Power BI | Data modeling, DAX measures, and interactive dashboards |
+| Git & GitHub | Version control and project documentation |
 
 ## Dataset
 
-The project uses the Global Superstore dataset, containing sales transactions, products, customers, shipping information, geographical data and profitability metrics.
+The project uses the Global Superstore dataset, containing transactional sales, customer, product, shipping, and geographical information.
 
-- **Rows:** 51,290
-- **Original columns:** 24
-- **Processed columns:** 30
-- **Orders:** 25,035
-- **Customers:** 1,590
-- **Period:** 2011–2014
+| Dataset Information | Value |
+|---|---:|
+| Total Records | 51,290 |
+| Original Columns | 24 |
+| Processed Columns | 30 |
+| Total Orders | 25,035 |
+| Total Customers | 1,590 |
+| Analysis Period | 2011–2014 |
 
 ## Data Preparation & Quality
 
-Data preparation and validation were performed using Python.
+Python was used to inspect, clean, transform, and validate the dataset before analysis.
+
+Key preparation activities:
 
 - Checked missing values and duplicate records.
-- Evaluated data types and date consistency.
+- Standardized data types and date fields.
 - Validated order and shipping dates.
-- Checked sales, quantity, shipping costs and discounts.
+- Checked sales, quantities, shipping costs, and discount values.
 - Reviewed profit and profit margin calculations.
 - Created additional analytical columns.
-- Prepared the cleaned dataset for SQL, Excel and Power BI.
+- Prepared the processed dataset for SQL, Excel, and Power BI.
 
 ### Data Quality Results
 
 - 51,290 records analyzed.
-- No duplicate records identified.
-- Missing postal codes evaluated and handled during processing.
-- Invalid date records: 0.
-- Negative sales records: 0.
-- Invalid discount values: 0.
-- Negative shipping cost records: 0.
-- Zero sales records: 0.
-- Invalid quantity records: 0.
+- 0 duplicate records in the processed dataset.
+- Missing postal codes identified and handled during data preparation.
+- 0 invalid date records.
+- 0 negative sales records.
+- 0 invalid discount values.
+- 0 negative shipping cost records.
+- 0 zero-sales records.
+- 0 invalid quantity records.
+
+The original dataset contained missing postal code values. These were evaluated during data preparation, and the processed dataset contains no missing values.
 
 ## Analytical Workflow
 
-### 1. Python
+### 1. Python — Data Preparation and Analysis
 
 - Data loading and inspection.
 - Data cleaning and preprocessing.
-- Data quality checks and validation.
+- Data quality validation.
 - Exploratory data analysis.
-- Business analysis.
-- Data export and preparation for downstream tools.
+- Business metric calculations.
+- Export of processed data.
 
-### 2. SQL
+### 2. SQL — Business Analysis
 
 - Sales and profit aggregations.
 - Sales trends over time.
-- Market and regional analysis.
-- Product and sub-category performance.
+- Market and regional performance.
+- Product and sub-category analysis.
 - Customer segment analysis.
 - Discount and profitability analysis.
 - Advanced business queries.
 
-### 3. Excel
+### 3. Excel — Business Reporting
 
-- Pivot tables and PivotCharts.
+- PivotTables and PivotCharts.
 - Sales and profit summaries.
-- Market, region, category and customer analysis.
+- Market, region, category, and customer analysis.
 - KPI calculations.
 - Interactive data exploration.
 
-### 4. Power BI
+[View Excel Analysis](excel/sales_analysis.xlsx)
+
+### 4. Power BI — Interactive Dashboards
 
 - Data modeling and calendar table.
 - DAX measures and KPIs.
 - Year-over-year analysis.
-- Interactive slicers.
-- Cross-filtering between visuals.
-- Desktop and mobile report layouts.
+- Interactive slicers and cross-filtering.
 - Dashboard navigation.
+- Desktop and mobile report layouts.
+
+[View Power BI Report](powerbi/sales.pbix)
 
 ## Key Performance Indicators
 
-- Total Sales: $12,642,501.91
-- Total Profit: $1,467,457.29
-- Profit Margin: 11.61%
-- Total Orders: 25,035
-- Total Customers: 1,590
-- Total Quantity: 178,312
+| KPI | Result |
+|---|---:|
+| Total Sales | $12,642,501.91 |
+| Total Profit | $1,467,457.29 |
+| Profit Margin | 11.61% |
+| Total Orders | 25,035 |
+| Total Customers | 1,590 |
+| Total Quantity Sold | 178,312 |
 
 ## Key Business Insights
 
-- APAC was the strongest market in terms of sales and profitability.
+### Market Performance
+
+- APAC was the strongest market in terms of sales and total profit.
 - EMEA presented a relatively low profit margin of 5.45%.
-- Southeast Asia had a profit margin of approximately 2.02%.
-- Technology was the strongest category in terms of sales and profit.
+- Southeast Asia recorded a profit margin of approximately 2.02%, indicating an opportunity to investigate regional profitability.
+
+### Product Performance
+
+- Technology was the strongest product category in terms of sales and profit.
 - The Tables sub-category generated significant losses.
 - Copiers were among the highest-profit sub-categories.
 - Paper presented a high profit margin.
-- Discounts above 30% were associated with negative profit margins, suggesting a need for discount strategy evaluation.
-- Canon imageCLASS 2200 was the most profitable product identified in the analysis.
+- Canon imageCLASS 2200 was the most profitable product identified.
 - Cubify CubeX was among the products with the largest losses.
 
-## Dashboards
+### Discount Strategy
 
-### Sales Performance Overview
+- High discount levels were associated with negative profitability.
+- Discounts above 30% presented a significant profitability concern.
+- Discount policies should be evaluated to balance revenue growth and profit margins.
 
-Provides an overview of sales, profit, profit margin, orders, average order value, sales trends, markets, customer segments and categories.
+## Power BI Dashboards
+
+### 1. Sales Performance Overview
+
+Provides an executive overview of sales, profit, profit margin, orders, average order value, monthly performance, markets, and product categories.
 
 ![Sales Performance Overview](images/sales_performance_overview.png)
 
-### Profitability Drivers
+### 2. Profitability Drivers
 
-Explores profitability by sub-category, discount patterns, market and region performance, and top-performing products.
+Explores profit by sub-category, discount impact, customer segment performance, market and regional profitability, and the top 10 products by profit.
 
 ![Profitability Drivers](images/profitability_drivers.png)
 
@@ -142,10 +172,22 @@ sales-performance-analytics/
 │
 ├── data/
 │   ├── raw/
+│   │   └── Global_Superstore2.csv
 │   └── processed/
+│       └── sales_clean.csv
+│
+├── excel/
+│   └── sales_analysis.xlsx
+│
+├── images/
+│   ├── sales_performance_overview.png
+│   └── profitability_drivers.png
 │
 ├── notebooks/
 │   └── 01_sales_analysis.ipynb
+│
+├── powerbi/
+│   └── sales.pbix
 │
 ├── scripts/
 │   ├── create_database.py
@@ -157,21 +199,52 @@ sales-performance-analytics/
 │   ├── 03_advanced_analysis.sql
 │   └── sales_analysis.db
 │
-├── excel/
-│
-├── powerbi/
-│
-├── images/
-│   ├── sales_performance_overview.png
-│   └── profitability_drivers.png
-│
-├── requirements.txt
 ├── .gitignore
-└── README.md
+├── README.md
+└── requirements.txt
 ```
+
+## Installation & Usage
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/beatrizsentoma/sales-performance-analytics.git
+cd sales-performance-analytics
+```
+
+### 2. Create a Virtual Environment
+
+```bash
+python -m venv .venv
+```
+
+### 3. Activate the Environment
+
+Windows PowerShell:
+
+```powershell
+.venv\Scripts\Activate.ps1
+```
+
+### 4. Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 5. Explore the Project
+
+- Open `notebooks/01_sales_analysis.ipynb` to explore the Python analysis.
+- Open the SQL scripts in the `sql/` directory to review business queries.
+- Open `excel/sales_analysis.xlsx` to explore the Excel analysis.
+- Open `powerbi/sales.pbix` using Power BI Desktop to interact with the dashboards.
 
 ## Conclusion
 
-This project demonstrates an end-to-end data analytics workflow, combining Python, SQL, Excel and Power BI to transform raw sales data into business insights.
+This project demonstrates an end-to-end data analytics workflow, combining Python, SQL, Excel, and Power BI to transform raw sales data into meaningful business insights.
 
-The analysis highlights the importance of evaluating profitability alongside sales growth, understanding regional and product performance, and assessing discount strategies to support better business decisions.
+The analysis highlights why profitability should be evaluated alongside revenue, how product and regional performance can reveal business opportunities, and why discount strategies require careful monitoring.
+
+The final deliverables include a cleaned dataset, SQL analysis, an Excel workbook, and interactive Power BI dashboards.
+
